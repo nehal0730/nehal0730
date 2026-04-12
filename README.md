@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋, I'm Nehal Jain  <br>🚀 AI/ML Enthusiast | 🌐 Full Stack Developer<br>🔭 I’m currently working on "FinSight AI – Financial Risk & Compliance Assistant"<br>🌱 I’m currently learning LangChain, RAG, FastAPI, and Advanced System Design<br>👯 I’m looking to collaborate on AI/ML and MERN Stack-based real-world projects<br>💬 Ask me about AI/ML, MERN Stack, C++ and DSA<br>📫 How to reach me: nehaljain0730@gmail.com<br>⚡ Fun fact: I love turning real-life problems into smart tech solutions!<br><br><br><br><br>
+Hi 👋, I'm Nehal Jain  <br>🚀 AI/ML Enthusiast | 🌐 Full Stack Developer<br>🔭 I’m currently working on "FinSight AI – Financial Risk & Compliance Assistant"<br>🌱 I’m currently learning LangChain, RAG, FastAPI, and Advanced System Design<br>👯 I’m looking to collaborate on AI/ML and MERN Stack-based real-world projects<br>📫 How to reach me: nehaljain0730@gmail.com<br>⚡ Fun fact: I love turning real-life problems into smart tech solutions!<br><br><br><br><br>
 
 
 ## 🌐 Socials:
